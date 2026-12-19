@@ -18,6 +18,18 @@ h1 , h3{
 }
 .post a{
     color: rgb(240, 237, 242);
-    background-color: blue;
+    background-color: rgb(231, 86, 212);
     text-decoration: none;
+}
+p+h3{
+    text-decoration: line-through;
+}
+.upvote+button{
+    background-color: aquamarine;
+}
+div>input{
+    background-color: azure;
+}
+input[type="text"]{
+    color: coral;
 }
