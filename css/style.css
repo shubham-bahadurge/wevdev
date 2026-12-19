@@ -31,5 +31,12 @@ div>input{
     background-color: azure;
 }
 input[type="text"]{
-    color: coral;
+    color: rgb(16, 6, 2);
+}
+button:hover {
+    background-color: black;
+    color: white;
+}
+button:active {
+    background-color: deeppink;
 }
