@@ -1,0 +1,27 @@
+h1{
+   
+text-align: center;
+color: #f00;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    color: #f00;;
+    text-align: center;
+    line-height: 30px;
+}
+h3{
+    color: black;
+    text-align: center;
+}
+a{
+    color: #0f0;
+    text-decoration: none;
+}
+button{
+    background-color: #fff;
+    color:blueviolet;
+}
+textarea{
+    color: black;
+     
+}
