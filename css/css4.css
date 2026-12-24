@@ -39,6 +39,9 @@ div:nth-of-type(3n){
     opacity: 0;
     transition: 4s;
     transform: translate(210px);
+     background-image: url("shubhiii.jpg");
+     background-size: contain;
+    
 }
 #three:hover{
     height: 100px;
@@ -46,4 +49,8 @@ div:nth-of-type(3n){
     background-color: aquamarine;
     transition: 3s;
     transform: rotate(90deg)translate(-210px);
+}
+#four{
+    background-image: url("shubhiii.jpg");
+     background-size: contain;
 }
