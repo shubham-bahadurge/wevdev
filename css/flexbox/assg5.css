@@ -1,0 +1,37 @@
+#parent{
+    height: 400px;
+    width: 400px;
+    border: 2px,solid,black;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 15px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#parent div {
+    height: 100px;
+    width:  100px;
+    
+    background-color: azure;
+    font-size: 50px;
+    border: 2px,solid,black;
+    text-align: center;
+     border-radius: 15px;
+}
+#outter{
+    height: 50px;
+    width: 900px;
+    background-color: lightpink;
+    border: 2px solid green;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+#outter div {
+    height: 50;
+    width: 80;
+    font-size: 24px;
+    display: inline-block;
+    margin-right: 20px;
+}
