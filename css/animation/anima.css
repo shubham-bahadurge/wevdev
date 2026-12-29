@@ -1,0 +1,13 @@
+@keyframes abc {
+    from{font-size: 10px;}
+    to{font-size: 20px;}
+    
+}
+p{
+    animation-name: abc;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-direction: normal;
+}
