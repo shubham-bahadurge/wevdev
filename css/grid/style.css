@@ -1,0 +1,26 @@
+#shu{
+    background-color: rgb(62, 214, 214);
+    border: 2px solid black;
+    height: 300px;
+    width: 600px;
+    display: grid;
+    /* grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: 50px 50px 50px 50px;
+     */
+     grid-template-columns: repeat(4,1fr);
+     grid-template-rows: repeat(4,1fr);
+     row-gap: 10px;
+     column-gap: 10px;
+     place-items: center;
+}
+#shu div {
+    background-color: rgb(238, 159, 219);
+    height: 50px;
+    width: 100px;
+    border: 2px solid black;
+    text-align: center;
+}
+#st{
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
